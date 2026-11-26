@@ -11,9 +11,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Studio of Sadiq</title>
-<meta name="description" content="The works, research and engineering of Sadiq Khan: open textbooks, scientific software, offline-first tools, and the forthcoming SAEngine.">
+<meta name="description" content="The works, research and engineering of Sadiq Khan: SAEngine, the Debate Operating System, the Electrical Basics textbooks, the Nuclear IDE physics workbenches, and published research.">
 <meta property="og:title" content="The Studio of Sadiq">
-<meta property="og:description" content="Open textbooks, scientific software, offline-first tools, and the forthcoming SAEngine.">
+<meta property="og:description" content="SAEngine, the Debate Operating System, the Electrical Basics textbooks, the Nuclear IDE physics workbenches, and published research.">
 <meta property="og:image" content="https://avatars.githubusercontent.com/u/293112200?v=4">
 <link rel="canonical" href="https://the-studio-of-sadiq.github.io/">
 <link rel="icon" href="https://avatars.githubusercontent.com/u/293112200?s=64&v=4">
@@ -73,9 +73,9 @@ nav .wrap { display: flex; align-items: center; justify-content: space-between; 
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; white-space: nowrap; }
 .brand img { width: 28px; height: 28px; border-radius: 7px; }
 nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; font-size: 14px; }
-nav ul a { text-decoration: none; color: var(--muted); }
+nav ul a { text-decoration: none; color: var(--muted); white-space: nowrap; }
 nav ul a:hover { color: var(--ink); }
-@media (max-width: 720px) { nav ul { display: none; } }
+@media (max-width: 900px) { nav ul { display: none; } }
 
 /* Hero */
 header.hero { padding: 96px 0 72px; }
@@ -183,8 +183,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="brand" href="#top"><img src="https://avatars.githubusercontent.com/u/293112200?s=64&v=4" alt="">The Studio of Sadiq</a>
     <ul>
       <li><a href="#saengine">SAEngine</a></li>
-      <li><a href="#books">Textbooks</a></li>
-      <li><a href="#science">Scientific software</a></li>
+      <li><a href="#books">Electrical Basics</a></li>
+      <li><a href="#science">Nuclear IDE</a></li>
+      <li><a href="#debate">Debate OS</a></li>
       <li><a href="#tools">Tools</a></li>
       <li><a href="#research">Research</a></li>
     </ul>
@@ -197,8 +198,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h1>A public wall of works.</h1>
     <p class="lede">Open engineering and science textbooks, GUIs that bring classic Fortran physics codes to the browser, offline-first software for debate and MUN, and published research. Everything here is built in the open.</p>
     <div class="stats">
-      <div class="stat"><b>6</b><span>open textbooks</span></div>
-      <div class="stat"><b>2,800+</b><span>pages of PDF</span></div>
+      <div class="stat"><b>8</b><span>open textbooks</span></div>
+      <div class="stat"><b>4,400+</b><span>pages of PDF</span></div>
       <div class="stat"><b>600+</b><span>computed figures</span></div>
       <div class="stat"><b>13</b><span>public repositories</span></div>
     </div>
@@ -212,7 +213,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="pill"><i></i>In development</span>
         <h2>SAEngine</h2>
         <p>The next major work from the studio. Details are under wraps for now; this is where it will launch.</p>
-        <a class="btn" href="https://github.com/The-Studio-of-Sadiq">Follow the studio on GitHub →</a>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+          <a class="btn" href="https://github.com/The-Studio-of-Sadiq">Follow the studio on GitHub →</a>
+          <a class="btn" href="https://github.com/orgs/The-Studio-of-Sadiq/projects/8" style="background:transparent;color:var(--engine-ink);border:1px solid rgba(255,255,255,.22)">Project board</a>
+        </div>
       </div>
       <div class="engine-mark" aria-hidden="true">
         <svg viewBox="0 0 320 320" fill="none">
@@ -235,8 +239,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="books">
   <div class="wrap">
     <div class="section-head">
-      <div><div class="eyebrow">Open textbooks</div><h2>The library</h2></div>
-      <p>Markdown and LaTeX vaults with figures computed by script, a one-command PDF build, and an MCP server so AI assistants can read and cite the books.</p>
+      <div><div class="eyebrow">Open textbooks</div><h2>Electrical Basics</h2></div>
+      <div>
+        <p>Markdown and LaTeX vaults with figures computed by script, a one-command PDF build, and an MCP server so AI assistants can read and cite the books.</p>
+        <div class="links"><a href="https://github.com/orgs/The-Studio-of-Sadiq/projects/7">Project board</a></div>
+      </div>
     </div>
     <div class="grid">
       <article class="card book" style="--spine:#3d6fb4">
@@ -253,13 +260,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="facts"><span>Theory map</span><span>Reductions &amp; approximations</span></div>
         <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/Engineering-Physics">Repository</a></div>
       </article>
-      <article class="card book" style="--spine:#2f8f6b">
-        <div class="top"><span class="tag">Chemistry</span><span class="lang">Python</span></div>
-        <h3>Advanced Chemistry</h3>
-        <p>Quantum chemistry built up from physics with no arbitrary exceptions: 23 core chapters, 14 specializations from organic to nuclear, and 5 appendices.</p>
-        <div class="facts"><span>249 figures</span><span>PDF build</span><span>MCP server</span></div>
-        <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry">Repository</a><a href="https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/wiki">Wiki</a></div>
-      </article>
       <article class="card book" style="--spine:#c0812b">
         <div class="top"><span class="tag">EE · Book 3</span><span class="lang">Markdown</span></div>
         <h3>Circuits, Signals and Communications</h3>
@@ -267,12 +267,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="facts"><span>35 chapters</span><span>201 figures</span><span>780-page PDF</span><span>MCP server</span></div>
         <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/Circuits-Signals-and-Communications">Repository</a><a href="https://github.com/The-Studio-of-Sadiq/Circuits-Signals-and-Communications/wiki">Wiki</a></div>
       </article>
+      <article class="card book" style="--spine:#3a7ca5">
+        <div class="top"><span class="tag">EE · Book 4</span></div>
+        <h3>Electronics and Computing</h3>
+        <p>Devices, analog and digital, architecture, embedded systems and VLSI.</p>
+        <div class="facts"><span>35 chapters</span><span>654-page PDF</span><span>v1.0.0</span></div>
+        <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/Electronics-and-Computing">Repository</a><a href="https://github.com/The-Studio-of-Sadiq/Electronics-and-Computing/wiki">Wiki</a></div>
+      </article>
       <article class="card book" style="--spine:#b4532a">
         <div class="top"><span class="tag">EE · Book 5</span><span class="lang">Markdown</span></div>
         <h3>Electrical Energy and Machines</h3>
         <p>Magnetic circuits, transformers, machines and drives, generation and storage, power-system analysis and protection, power quality, smart grids and safety.</p>
         <div class="facts"><span>30 chapters</span><span>174 figures</span><span>600-page PDF</span><span>MCP server</span></div>
         <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/Electrical-Energy-and-Machines">Repository</a><a href="https://github.com/The-Studio-of-Sadiq/Electrical-Energy-and-Machines/wiki">Wiki</a></div>
+      </article>
+      <article class="card book" style="--spine:#8b4a2b">
+        <div class="top"><span class="tag">EE · Book 6</span></div>
+        <h3>Applications and Integrations</h3>
+        <p>Project-oriented systems integration.</p>
+        <div class="facts"><span>38+ chapters</span><span>953-page PDF</span><span>v1.0.0</span></div>
+        <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/Applications-and-Integrations">Repository</a><a href="https://github.com/The-Studio-of-Sadiq/Applications-and-Integrations/wiki">Wiki</a></div>
+      </article>
+      <article class="card book" style="--spine:#2f8f6b">
+        <div class="top"><span class="tag">Chemistry</span><span class="lang">Python</span></div>
+        <h3>Advanced Chemistry</h3>
+        <p>Quantum chemistry built up from physics with no arbitrary exceptions: 23 core chapters, 14 specializations from organic to nuclear, and 5 appendices.</p>
+        <div class="facts"><span>249 figures</span><span>PDF build</span><span>MCP server</span></div>
+        <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry">Repository</a><a href="https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/wiki">Wiki</a></div>
       </article>
       <article class="card book" style="--spine:#5b6670">
         <div class="top"><span class="tag">Materials</span><span class="lang">Python</span></div>
@@ -288,8 +309,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="science">
   <div class="wrap">
     <div class="section-head">
-      <div><div class="eyebrow">Scientific software</div><h2>Physics workbenches</h2></div>
-      <p>Modern, installable web interfaces for established Fortran codes in nuclear and atomic physics, from input deck to publication-ready plot.</p>
+      <div><div class="eyebrow">Scientific software</div><h2>Nuclear IDE</h2></div>
+      <div>
+        <p>Browser workbenches for established Fortran nuclear and atomic physics codes, compiled to WebAssembly so they run offline as installable apps.</p>
+        <div class="links"><a href="https://github.com/orgs/The-Studio-of-Sadiq/projects/4">Project board</a></div>
+      </div>
     </div>
     <div class="grid">
       <article class="card">
@@ -302,21 +326,38 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <article class="card">
         <div class="top"><span class="tag">Atomic physics</span><span class="lang">TypeScript</span></div>
         <h3>Electron Scattering Simulator</h3>
-        <p>An ELSEPA physics workbench for elastic scattering of electrons and positrons by atoms and molecules using Dirac partial-wave calculations. Built with the HSTU Research Society.</p>
+        <p>A physics workbench (ELSEPA 2021, v2.0.0) for elastic scattering of electrons and positrons by atoms and molecules using Dirac partial-wave calculations. Built with the HSTU Research Society.</p>
         <div class="facts"><span>PWA</span><span>Energy sweeps</span><span>Data comparison</span></div>
         <div class="links"><a href="https://electron-scattering.onrender.com/">Live app</a><a href="https://github.com/The-Studio-of-Sadiq/Electron-Scattering">Repository</a></div>
+      </article>
+      <article class="card">
+        <div class="top"><span class="tag">Nuclear physics</span></div>
+        <h3>DFMSPH</h3>
+        <p>A GUI for DFMSPH double-folding nucleus–nucleus potentials, as an installable web app.</p>
+        <div class="facts"><span>PWA</span></div>
+        <div class="links"><a href="https://dfmsph-pwa.vercel.app">Live app</a><a href="https://github.com/The-Studio-of-Sadiq/DFMSPH-PWA">Repository</a></div>
       </article>
     </div>
   </div>
 </section>
 
-<section id="tools">
+<section id="debate">
   <div class="wrap">
     <div class="section-head">
-      <div><div class="eyebrow">Software</div><h2>Offline-first tools</h2></div>
-      <p>Software for debate tournaments, Model UN and online communities that keeps working when the venue Wi-Fi doesn't.</p>
+      <div><div class="eyebrow">Software</div><h2>Debate Operating System</h2></div>
+      <div>
+        <p>Free, offline-first tools that cover a debate tournament end to end: SimpleTab runs the tab room, Debate Adjudicator runs each debate room.</p>
+        <div class="links"><a href="https://github.com/orgs/The-Studio-of-Sadiq/projects/9">Project board</a></div>
+      </div>
     </div>
     <div class="grid">
+      <article class="card">
+        <div class="top"><span class="tag">Debate</span></div>
+        <h3>SimpleTab</h3>
+        <p>Offline-first tab software for British Parliamentary and two-team formats up to WUDC size. One host laptop runs draws, allocation, results and the break with no internet; tab staff join over a local network, and optional phone ballots never stop a tournament. Successor to CrabbyTab.</p>
+        <div class="facts"><span>Offline-first</span><span>BP &amp; two-team formats</span><span>WUDC scale</span></div>
+        <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/simpletab">Repository</a></div>
+      </article>
       <article class="card">
         <div class="top"><span class="tag">Debate</span><span class="lang">TypeScript</span></div>
         <h3>Debate Adjudicator</h3>
@@ -326,11 +367,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
       <article class="card">
         <div class="top"><span class="tag">Debate</span><span class="lang">TypeScript</span></div>
-        <h3>CrabbyTab</h3>
-        <p>A free, offline-first tournament tab system inspired by Tabbycat: draws, adjudicator allocation, ballots, standings, breaks and participant portals, with the tab room's data kept on the device.</p>
+        <h3>CrabbyTab (legacy)</h3>
+        <p>A free, offline-first tournament tab system inspired by Tabbycat: draws, adjudicator allocation, ballots, standings, breaks and participant portals, with the tab room's data kept on the device. Superseded by SimpleTab.</p>
         <div class="facts"><span>Next.js</span><span>BP &amp; two-team formats</span><span>Tabbycat parity</span></div>
         <div class="links"><a href="https://the-studio-of-sadiq.github.io/crabbytab/">Guide</a><a href="https://github.com/The-Studio-of-Sadiq/crabbytab">Repository</a></div>
       </article>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="eyebrow">Software</div><h2>Other tools</h2></div>
+      <p>Software for Model UN and online communities that keeps working when the venue Wi-Fi doesn't.</p>
+    </div>
+    <div class="grid">
       <article class="card">
         <div class="top"><span class="tag">Model UN</span><span class="lang">TypeScript</span></div>
         <h3>MUN Mesh</h3>
@@ -361,7 +413,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h3>Techno-Economic Feasibility of Modular Precast Concrete Systems in Bangladesh</h3>
         <p>A case study based on BNBC 2020. Includes structural load simulation, bill of quantities, GIS and remote-sensing data, and the full results workbook.</p>
         <div class="facts"><span>BNBC 2020</span><span>BOQ</span><span>GIS</span></div>
-        <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/Prefab-RCC-feasibility-in-BD">Materials</a></div>
+        <div class="links"><a href="https://github.com/The-Studio-of-Sadiq/Prefab-RCC-feasibility-in-BD">Materials</a><a href="https://github.com/orgs/The-Studio-of-Sadiq/projects/3">Project board</a></div>
       </article>
     </div>
   </div>
